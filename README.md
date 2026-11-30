@@ -155,20 +155,7 @@ On some networks this fails intermittently while building `dbt-core-experimental
 | [`scripts/`](scripts/) | SQL runner, benchmark, notebook runner, lineage, dashboard check, BI export |
 | [`powerbi/`](powerbi/) | DAX measures and guide for a Power BI version (deferred) |
 
-## What I learned
 
-- **Confounding is the default, not the exception.** In operational data the "treatment"
-  (fast response) is chosen by people who see the outcome coming. Drawing the causal graph
-  first decided which variables to adjust for — and which (follow-ups, meetings) must not be.
-- **Pre-registration changes how you work.** Committing the plan before the code made every
-  later change visible (three documented deviations) and kept me from choosing the convenient
-  explanation when an interval narrowly missed the truth.
-- **Tests catch what review misses.** A heatmap bug, a funnel step above 100 %, a separating
-  logistic model, a `.gitignore` rule hiding a whole docs folder — each was found by a test, a
-  reconciliation or the CI running on a clean machine, not by reading the code.
-- **Data quality is a measurement, not a cleaning step.** Duplicates, missingness mechanisms
-  and timestamp errors each moved a KPI; making them visible (scorecard, known-issues register)
-  mattered more than removing them.
 
 ## License
 
